@@ -19,9 +19,9 @@ I own the path from design hand-off to release: CMS platforms, custom applicatio
 - [release-plan](https://github.com/theskript/release-plan): a plan, apply, verify and rollback method for releasing a built folder onto a target folder, on sample data. Read-only plan, a reviewed plan id that apply must match, backups, a ledger, tests, no dependencies.
 - [evidence-gated-build](https://github.com/theskript/evidence-gated-build): a refuse-by-default compiler for an invented layout format, with a corpus, a canary and a numeric verifier, and in-sample and held-out results reported separately. Tests, no dependencies.
 - [reservation-api](https://github.com/theskript/reservation-api): a FastAPI service where the database, not application code, allows one live reservation per slot, with idempotent creation, expiring holds, version-guarded confirm and checksummed migrations. 169 tests, and a Docker image built in CI.
-- [laravel-reservations](https://github.com/theskript/laravel-reservations): the same reservation rules in Laravel, with a partial unique index in a migration and problem+json errors. 20 feature tests.
+- [laravel-reservations](https://github.com/theskript/laravel-reservations): the same reservation rules in Laravel, with a partial unique index in a migration and problem+json errors. 21 feature tests.
 - [s3-backup-verify](https://github.com/theskript/s3-backup-verify): a command-line tool that backs a directory up to S3 with a manifest written last, never deletes, verifies every object and restores with checksums. 121 tests against a simulated S3.
-- [veeva-clm-demo](https://github.com/theskript/veeva-clm-demo): a Veeva CLM presentation and an approved email on invented content, with navigation and clickstream tracking, checks and one package per key message. 8 tests.
+- [veeva-clm-demo](https://github.com/theskript/veeva-clm-demo): a Veeva CLM presentation and an approved email on invented content, with navigation and clickstream tracking, checks and one package per key message. 11 tests.
 
 All twelve are demonstrations with no client or employer material. Each README states what was measured and what was not.
 
